@@ -1,10 +1,12 @@
-# Youtube Clone
+# YouTube Clone
 
-This project is a practical hands-on on flex layouts. The ideia with thsis webpage clone is practice design layouts with flexbox only.
+A static YouTube interface clone designed as a hands-on practice project for learning CSS Flexbox. This project recreates a webpage layout using Flexbox for all layout structures.
+
+The page is not responsive and is intended for desktop screens only.
 
 ## Tech Stack
 
-**Frontend**: HTML5, CSS3
+**Frontend:** HTML5, CSS3
 
 ## Quick Start
 
@@ -13,6 +15,6 @@ This project is a practical hands-on on flex layouts. The ideia with thsis webpa
 1. **Clone the repository**
 
 ```bash
-   git clone [https://github.com/username/project-name.git](https://github.com/username/project-name.git)
-   cd project-name
+   git clone https://github.com/username/youtube-clone.git
+   cd youtube-clone
 ```

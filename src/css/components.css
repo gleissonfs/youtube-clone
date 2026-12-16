@@ -85,8 +85,14 @@
   cursor: pointer;
 }
 
+.main-content {
+  flex-wrap: nowrap;
+  --cluster-gap: 1rem;
+  align-items: start;
+}
+
 .video-container {
-  width: 70%;
+  flex: 1 1 70%;
 }
 
 .video-player {
@@ -198,4 +204,70 @@
 }
 .comment-bttn {
   font-size: var(--font-xs);
+}
+
+.recommended-section {
+  flex: 1 1 30%;
+}
+
+.badge {
+  --cluster-gap: 0.5rem;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.badge span {
+  flex-shrink: 0;
+  background-color: oklch(from var(--bg-color) calc(l + 0.1) c h);
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.badge span:first-child {
+  background-color: var(--light-text);
+  color: var(--bg-color);
+}
+
+.recommended-video {
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.video-cover {
+  flex: 1 1 calc(50% - 0.5rem);
+  max-width: 50%;
+  min-width: 0;
+  position: relative;
+}
+.video-cover img {
+  border-radius: var(--radius-sm);
+}
+.video-duration {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.25rem;
+  background-color: var(--bg-color);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem;
+}
+.video-info {
+  --stack-gap: 0.5rem;
+  flex: 1 1 calc(50% - 0.5rem);
+  max-width: 50%;
+  min-width: 0;
+}
+.video-info h2 {
+  font-size: var(--font-sm);
+  font-weight: normal;
+}
+.video-info span {
+  --cluster-gap: 0;
+  justify-content: start;
+  font-size: var(--font-xs);
+  color: oklch(from var(--light-text) calc(l - 0.2) c h);
+}
+
+.video-container span > svg {
+  stroke: oklch(from var(--light-text) calc(l - 0.1) c h);
 }
