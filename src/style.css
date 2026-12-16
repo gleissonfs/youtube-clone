@@ -1,0 +1,39 @@
+@import url(css/reset.css);
+@import url(css/layout.css);
+@import url(css/components.css);
+
+@font-face {
+  font-family: "Roboto";
+  src: url(fonts/Roboto-Regular.ttf);
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(fonts/Roboto-Bold.ttf);
+  font-weight: bold;
+}
+
+:root {
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  --bg-color: #1b1717;
+  --light-text: #fff;
+  /*Typography  */
+  --font-xs: 0.75rem;
+  --font-sm: 1rem;
+  --font-md: 1.25rem;
+  --font-lg: 1.5rem;
+  --font-xl: 2rem;
+}
+
+.dark-theme {
+  background-color: var(--bg-color);
+  color: var(--light-text);
+  font-family: "Roboto", sans-serif;
+  font-size: var(--font-sm);
+}

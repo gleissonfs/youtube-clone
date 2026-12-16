@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+    <title>Youtube</title>
+  </head>
+  <body class="dark-theme">
+    <header class="container roboto mt-xs">
+      <nav class="cluster cluster--between">
+        <div class="cluster">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            height="24px"
+            width="24px"
+            fill="#e3e3e3"
+          >
+            <path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z" />
+          </svg>
+          <div class="logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              id="yt-ringo2-red-svg_yt77"
+              class="external-icon"
+              width="101"
+              height="20"
+              viewBox="0 0 101 20"
+              focusable="false"
+              aria-hidden="true"
+              style="
+                pointer-events: none;
+                display: inherit;
+                width: 100%;
+                height: 100%;
+              "
+            >
+              <g>
+                <path
+                  d="M14.4848 20C14.4848 20 23.5695 20 25.8229 19.4C27.0917 19.06 28.0459 18.08 28.3808 16.87C29 14.65 29 9.98 29 9.98C29 9.98 29 5.34 28.3808 3.14C28.0459 1.9 27.0917 0.94 25.8229 0.61C23.5695 0 14.4848 0 14.4848 0C14.4848 0 5.42037 0 3.17711 0.61C1.9286 0.94 0.954148 1.9 0.59888 3.14C0 5.34 0 9.98 0 9.98C0 9.98 0 14.65 0.59888 16.87C0.954148 18.08 1.9286 19.06 3.17711 19.4C5.42037 20 14.4848 20 14.4848 20Z"
+                  fill="#FF0033"
+                ></path>
+                <path d="M19 10L11.5 5.75V14.25L19 10Z" fill="white"></path>
+              </g>
+              <g id="youtube-paths_yt77">
+                <path
+                  d="M32.1819 2.10016V18.9002H34.7619V12.9102H35.4519C38.8019 12.9102 40.5619 11.1102 40.5619 7.57016V6.88016C40.5619 3.31016 39.0019 2.10016 35.7219 2.10016H32.1819ZM37.8619 7.63016C37.8619 10.0002 37.1419 11.0802 35.4019 11.0802H34.7619V3.95016H35.4519C37.4219 3.95016 37.8619 4.76016 37.8619 7.13016V7.63016Z"
+                ></path>
+                <path
+                  d="M41.982 18.9002H44.532V10.0902C44.952 9.37016 45.992 9.05016 47.302 9.32016L47.462 6.33016C47.292 6.31016 47.142 6.29016 47.002 6.29016C45.802 6.29016 44.832 7.20016 44.342 8.86016H44.162L43.952 6.54016H41.982V18.9002Z"
+                ></path>
+                <path
+                  d="M55.7461 11.5002C55.7461 8.52016 55.4461 6.31016 52.0161 6.31016C48.7861 6.31016 48.0661 8.46016 48.0661 11.6202V13.7902C48.0661 16.8702 48.7261 19.1102 51.9361 19.1102C54.4761 19.1102 55.7861 17.8402 55.6361 15.3802L53.3861 15.2602C53.3561 16.7802 53.0061 17.4002 51.9961 17.4002C50.7261 17.4002 50.6661 16.1902 50.6661 14.3902V13.5502H55.7461V11.5002ZM51.9561 7.97016C53.1761 7.97016 53.2661 9.12016 53.2661 11.0702V12.0802H50.6661V11.0702C50.6661 9.14016 50.7461 7.97016 51.9561 7.97016Z"
+                ></path>
+                <path
+                  d="M60.1945 18.9002V8.92016C60.5745 8.39016 61.1945 8.07016 61.7945 8.07016C62.5645 8.07016 62.8445 8.61016 62.8445 9.69016V18.9002H65.5045L65.4845 8.93016C65.8545 8.37016 66.4845 8.04016 67.1045 8.04016C67.7745 8.04016 68.1445 8.61016 68.1445 9.69016V18.9002H70.8045V9.49016C70.8045 7.28016 70.0145 6.27016 68.3445 6.27016C67.1845 6.27016 66.1945 6.69016 65.2845 7.67016C64.9045 6.76016 64.1545 6.27016 63.0845 6.27016C61.8745 6.27016 60.7345 6.79016 59.9345 7.76016H59.7845L59.5945 6.54016H57.5445V18.9002H60.1945Z"
+                ></path>
+                <path
+                  d="M74.0858 4.97016C74.9858 4.97016 75.4058 4.67016 75.4058 3.43016C75.4058 2.27016 74.9558 1.91016 74.0858 1.91016C73.2058 1.91016 72.7758 2.23016 72.7758 3.43016C72.7758 4.67016 73.1858 4.97016 74.0858 4.97016ZM72.8658 18.9002H75.3958V6.54016H72.8658V18.9002Z"
+                ></path>
+                <path
+                  d="M79.9516 19.0902C81.4116 19.0902 82.3216 18.4802 83.0716 17.3802H83.1816L83.2916 18.9002H85.2816V6.54016H82.6416V16.4702C82.3616 16.9602 81.7116 17.3202 81.1016 17.3202C80.3316 17.3202 80.0916 16.7102 80.0916 15.6902V6.54016H77.4616V15.8102C77.4616 17.8202 78.0416 19.0902 79.9516 19.0902Z"
+                ></path>
+                <path
+                  d="M90.0031 18.9002V8.92016C90.3831 8.39016 91.0031 8.07016 91.6031 8.07016C92.3731 8.07016 92.6531 8.61016 92.6531 9.69016V18.9002H95.3131L95.2931 8.93016C95.6631 8.37016 96.2931 8.04016 96.9131 8.04016C97.5831 8.04016 97.9531 8.61016 97.9531 9.69016V18.9002H100.613V9.49016C100.613 7.28016 99.8231 6.27016 98.1531 6.27016C96.9931 6.27016 96.0031 6.69016 95.0931 7.67016C94.7131 6.76016 93.9631 6.27016 92.8931 6.27016C91.6831 6.27016 90.5431 6.79016 89.7431 7.76016H89.5931L89.4031 6.54016H87.3531V18.9002H90.0031Z"
+                ></path>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="cluster search-container">
+          <div class="cluster search-input">
+            <input type="text" placeholder="Search" class="input" />
+            <span class="input--icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M19.6,21l-6.3-6.3q-0.75,0.6-1.72,0.95T9.5,16q-2.72,0-4.61-1.89Q3,12.23 3,9.5Q3,6.77 4.89,4.89T9.5,3t4.61,1.89T16,9.5q0,1.1-0.35,2.07T14.7,13.3L21,19.6L19.6,21ZM9.5,14q1.88,0 3.19-1.31T14,9.5T12.69,6.31T9.5,5T6.31,6.31T5,9.5t1.31,3.19T9.5,14Z"
+                />
+              </svg>
+            </span>
+          </div>
+          <span class="search--icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              height="24px"
+              width="24px"
+              fill="#e3e3e3"
+            >
+              <path
+                d="M9.88,13.13Q9,12.25 9,11V5Q9,3.75 9.88,2.88T12,2t2.13,0.88T15,5v6q0,1.25-0.88,2.13T12,14T9.88,13.13ZM12,8ZM11,21V17.93Q8.4,17.58 6.7,15.6T5,11H7q0,2.07 1.46,3.54T12,16t3.54-1.46T17,11h2q0,2.63-1.7,4.6T13,17.93V21H11Zm1.71-9.29Q13,11.43 13,11V5q0-0.43-0.29-0.71T12,4T11.29,4.29T11,5v6q0,0.42 0.29,0.71T12,12t0.71-0.29Z"
+              />
+            </svg>
+          </span>
+        </div>
+        <div class="cluster">
+          <button type="button" class="bttn">
+            <span
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path d="M11,13H5V11h6V5h2v6h6v2H13v6H11V13Z" /></svg></span
+            >Create
+          </button>
+          <span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              height="24px"
+              width="24px"
+              fill="#e3e3e3"
+            >
+              <path
+                d="M4,19V17H6V10Q6,7.93 7.25,6.31T10.5,4.2V3.5q0-0.63 0.44-1.06T12,2t1.06,0.44T13.5,3.5V4.2q2,0.5 3.25,2.11T18,10v7h2v2H4Zm8-7.5ZM12,22q-0.82,0-1.41-0.59T10,20h4q0,0.82-0.59,1.41T12,22ZM8,17h8V10q0-1.65-1.17-2.82T12,6T9.18,7.18T8,10v7Z"
+              />
+            </svg>
+          </span>
+          <div class="avatar">
+            <img
+              src="src/assets/avatar.jpeg"
+              alt="profile photo"
+              title="profile photo"
+            />
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container roboto mt-sm">
+      <section class="video-container stack">
+        <video controls class="video-player">
+          <source src="src/assets/video-publicidade.mp4" />
+        </video>
+        <h1 class="title-video">
+          SÉRIE A PRIORIDADE DA PRESENÇA - PT 3 | O DESEJO DE DEU PAI // PR. TEO
+          HAYASHI
+        </h1>
+        <div class="cluster cluster--between">
+          <div class="cluster">
+            <div class="avatar">
+              <span>A</span>
+            </div>
+            <div class="stack bio-channel">
+              <p>Zion Lisboa</p>
+              <span>32.2k subscribers</span>
+            </div>
+            <button class="bttn bttn-negative">Subscribe</button>
+          </div>
+          <div class="cluster icons-container">
+            <div class="cluster like-container">
+              <span class="cluster">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path
+                    d="M18,21H7V8l7-7l1.25,1.25q0.18,0.17 0.29,0.47T15.65,3.3V3.65L14.55,8H21q0.8,0 1.4,0.6T23,10v2q0,0.17-0.05,0.38t-0.1,0.38l-3,7.05q-0.23,0.5-0.75,0.85T18,21ZM9,19h9l3-7V10H12l1.35-5.5L9,8.85V19ZM9,8.85V10v2v7V8.85ZM7,8v2H4v9H7v2H2V8H7Z"
+                  />
+                </svg>
+                33K
+              </span>
+              <span class="cluster">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  height="24px"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path
+                    d="M6,3H17V16l-7,7L8.75,21.75q-0.17-0.18-0.29-0.48T8.35,20.7V20.35L9.45,16H3q-0.8,0-1.4-0.6T1,14V12q0-0.18 0.05-0.38t0.1-0.38l3-7.05Q4.38,3.7 4.9,3.35T6,3Zm9,2H6L3,12v2h9l-1.35,5.5L15,15.15V5Zm0,10.15V14V12V5V15.15ZM17,16V14h3V5H17V3h5V16H17Z"
+                  />
+                </svg>
+              </span>
+            </div>
+            <span class="bttn-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M17,22q-1.25,0-2.13-0.88T14,19q0-0.15 0.08-0.7L7.05,14.2q-0.4,0.38-0.93,0.59T5,15q-1.25,0-2.13-0.88T2,12T2.88,9.88T5,9Q5.6,9 6.13,9.21T7.05,9.8l7.03-4.1q-0.05-0.18-0.06-0.34T14,5q0-1.25 0.88-2.13T17,2t2.13,0.88T20,5T19.13,7.13T17,8q-0.6,0-1.13-0.21T14.95,7.2L7.93,11.3q0.05,0.18 0.06,0.34T8,12T7.99,12.36T7.93,12.7l7.03,4.1q0.4-0.38 0.92-0.59T17,16q1.25,0 2.13,0.88T20,19t-0.88,2.13T17,22Zm0-2q0.43,0 0.71-0.29Q18,19.43 18,19t-0.29-0.71T17,18t-0.71,0.29T16,19t0.29,0.71T17,20ZM5,13q0.43,0 0.71-0.29Q6,12.43 6,12T5.71,11.29T5,11q-0.42,0-0.71,0.29T4,12t0.29,0.71T5,13ZM17.71,5.71Q18,5.43 18,5T17.71,4.29T17,4T16.29,4.29T16,5t0.29,0.71T17,6t0.71-0.29ZM17,19ZM5,12ZM17,5Z"
+                />
+              </svg>
+            </span>
+            <span class="bttn-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M5,21V5Q5,4.17 5.59,3.59T7,3H17q0.82,0 1.41,0.59T19,5V21l-7-3L5,21Zm2-3.05l5-2.15l5,2.15V5H7V17.95ZM7,5H17H12H7Z"
+                />
+              </svg>
+            </span>
+            <span class="bttn-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                height="24px"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M6,14q-0.82,0-1.41-0.59T4,12t0.59-1.41T6,10q0.83,0 1.41,0.59Q8,11.18 8,12T7.41,13.41T6,14Zm6,0q-0.82,0-1.41-0.59T10,12t0.59-1.41T12,10t1.41,0.59Q14,11.18 14,12t-0.59,1.41T12,14Zm6,0q-0.82,0-1.41-0.59T16,12t0.59-1.41T18,10t1.41,0.59Q20,11.18 20,12t-0.59,1.41T18,14Z"
+                />
+              </svg>
+            </span>
+          </div>
+        </div>
+        <div class="stack description">
+          <div class="cluster description--head">
+            <span>7.6k views</span>
+            <span>Streamed 9mo ago</span>
+            <span>#ZionChurch #ZionLisboa #7NES</span>
+          </div>
+          <div>
+            <span> Subscribe on the channel: @ZionLisboa </span>
+          </div>
+        </div>
+        <div class="stack comments-section">
+          <div class="cluster comment-head">
+            <h2>5 comments</h2>
+            <button class="bttn">Sort By</button>
+          </div>
+          <div class="cluster comment-type">
+            <div class="avatar">
+              <img src="src/assets/avatar.jpeg" alt="avatar" />
+            </div>
+            <textarea
+              name="comment"
+              id="comment"
+              placeholder="Add a comment"
+              class="comment-area"
+            ></textarea>
+          </div>
+          <div class="stack comment">
+            <div class="cluster">
+              <div class="avatar">D</div>
+              <div class="stack comment-text">
+                <div class="cluster comment-datetime">
+                  <span>@denamachado9869</span>
+                  <span>6 months ago</span>
+                </div>
+                <div class="cluster">
+                  <p>
+                    Kkkkk qdo vc estiver tomando sorvete, fique tranquilo, vc
+                    está comendo salada processada. By Théo Hayashii kkkkk
+                  </p>
+                </div>
+                <div class="cluster comment-bttn">
+                  <span>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      height="24px"
+                      width="24px"
+                      fill="#e3e3e3"
+                    >
+                      <path
+                        d="M18,21H7V8l7-7l1.25,1.25q0.18,0.17 0.29,0.47T15.65,3.3V3.65L14.55,8H21q0.8,0 1.4,0.6T23,10v2q0,0.17-0.05,0.38t-0.1,0.38l-3,7.05q-0.23,0.5-0.75,0.85T18,21ZM9,19h9l3-7V10H12l1.35-5.5L9,8.85V19ZM9,8.85V10v2v7V8.85ZM7,8v2H4v9H7v2H2V8H7Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      height="24px"
+                      width="24px"
+                      fill="#e3e3e3"
+                    >
+                      <path
+                        d="M6,3H17V16l-7,7L8.75,21.75q-0.17-0.18-0.29-0.48T8.35,20.7V20.35L9.45,16H3q-0.8,0-1.4-0.6T1,14V12q0-0.18 0.05-0.38t0.1-0.38l3-7.05Q4.38,3.7 4.9,3.35T6,3Zm9,2H6L3,12v2h9l-1.35,5.5L15,15.15V5Zm0,10.15V14V12V5V15.15ZM17,16V14h3V5H17V3h5V16H17Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>Reply</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cluster">
+              <div class="avatar">D</div>
+              <div class="stack comment-text">
+                <div class="cluster comment-datetime">
+                  <span>@denamachado9869</span>
+                  <span>6 months ago</span>
+                </div>
+                <div class="cluster">
+                  <p>Quero o café que o Theo disse.</p>
+                </div>
+                <div class="cluster comment-bttn">
+                  <span>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      height="24px"
+                      width="24px"
+                      fill="#e3e3e3"
+                    >
+                      <path
+                        d="M18,21H7V8l7-7l1.25,1.25q0.18,0.17 0.29,0.47T15.65,3.3V3.65L14.55,8H21q0.8,0 1.4,0.6T23,10v2q0,0.17-0.05,0.38t-0.1,0.38l-3,7.05q-0.23,0.5-0.75,0.85T18,21ZM9,19h9l3-7V10H12l1.35-5.5L9,8.85V19ZM9,8.85V10v2v7V8.85ZM7,8v2H4v9H7v2H2V8H7Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      height="24px"
+                      width="24px"
+                      fill="#e3e3e3"
+                    >
+                      <path
+                        d="M6,3H17V16l-7,7L8.75,21.75q-0.17-0.18-0.29-0.48T8.35,20.7V20.35L9.45,16H3q-0.8,0-1.4-0.6T1,14V12q0-0.18 0.05-0.38t0.1-0.38l3-7.05Q4.38,3.7 4.9,3.35T6,3Zm9,2H6L3,12v2h9l-1.35,5.5L15,15.15V5Zm0,10.15V14V12V5V15.15ZM17,16V14h3V5H17V3h5V16H17Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>Reply</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
